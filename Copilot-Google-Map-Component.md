@@ -1,10 +1,10 @@
 The Copilot Google Map Component is a configurable Lightning Component that can be added to any Lightning page.  The component displays a location for the selected record providing map, street view and satellite images.  
 
-**Installation:**
+**Package Install**
 
 This component can be installed using this [package install link](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5w000002M8jZAAS)
 
-**Configuration:**
+**Configuration**
 
 The component is metadata driven.  Complete the following steps to enable the component for an object within your org:
 * Go to **Setup** --> **Custom Metadata**
