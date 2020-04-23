@@ -1,0 +1,1 @@
+The Copilot Google Map Component is a configurable Lightning Component that can be added to any Lightning page.  The component displays a location for the selected record providing map, street view and satellite images.  
