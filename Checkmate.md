@@ -8,10 +8,13 @@ Configuration
 
 The component is metadata driven. Complete the following steps to enable the component for an object within your org:
 
-1. Edit the Checklist Lightning page; Drop the Task Checklist Component on the page
-2. Edit the Opportunity Lightning page; Drop the Task Checklist Component on the page
-3. Go to **Setup **--> **Custom Settings**
-4. Create a new set of Business Hours (don’t update your default)
+1. Edit the Opportunity Lightning page; Drop the Task Checklist Component on the page
+2. Go to **Setup **--> **Custom Settings**
+3. Create a new set of Business Hours (don’t update your default)
     Name: Checklist Business Hour
     Timezone: GMT
     Un-check Saturday and Sunday as working days
+4. Go to **Setup **--> **Customer Metadata**
+    Select Manage Checklist Role Object
+    Click New
+    Populate values for Opportunity Team Member, or another object used to define Roles
