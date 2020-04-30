@@ -2,7 +2,7 @@ The Copilot Google Map Component is a configurable Lightning Component that can 
 
 **Package Install**
 
-This component can be installed using this [package install link](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5w000002M8jZAAS)
+This component can be installed using this [package install link](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5w000002NETBAA4)
 
 **Configuration**
 
