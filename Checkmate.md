@@ -2,7 +2,7 @@ The Checkmate application allows users to easily manage tasks related to any Sal
 
 **Package Install**
 
-This component can be installed using this [package install link](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t6g0000083czR)
+This component can be installed using this [package install link](https://login.salesforce.com/packaging/installPackage.apexp?p0=04t6g000008BxPi)
 
 Configuration
 
