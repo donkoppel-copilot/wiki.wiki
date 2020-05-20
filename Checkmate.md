@@ -9,7 +9,7 @@ Configuration
 The component is metadata driven. Complete the following steps to enable the component for an object within your org:
 
 1. Edit the Opportunity Lightning page; Drop the Task Checklist Component on the page
-2. Go to **Setup **--> **Custom Settings**
+2. Go to **Setup **--> **Custom Settings** --> **Business Hours**
 3. Create a new set of Business Hours (don’t update your default)
     Name: Checklist Business Hour
     Timezone: GMT
