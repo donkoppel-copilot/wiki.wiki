@@ -14,7 +14,10 @@ The component is metadata driven. Complete the following steps to enable the com
     Name: Checklist Business Hour
     Timezone: GMT
     Un-check Saturday and Sunday as working days
-4. Go to **Setup **--> **Customer Metadata**
+4. Go to **Setup **--> **Object Manager**
+    Go to **Fields and Relationships** on the Checklist Task Object
+    Select the **Assigned Role** field; add picklist values for Roles defined within your org
+5. Go to **Setup **--> **Customer Metadata**
     Select Manage Checklist Role Object
     Click New
     Populate values for Opportunity Team Member, or another object used to define Roles
