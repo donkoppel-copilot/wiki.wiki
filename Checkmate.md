@@ -11,8 +11,8 @@ The component is metadata driven. Complete the following steps to enable the com
 1. Edit the Opportunity Lightning page; Drop the Task Checklist Component on the page
 2. Go to **Setup **--> **Custom Settings** --> **Business Hours**
 3. Create a new set of Business Hours (don’t update your default)
-    Name: Checklist Business Hour
-    Timezone: GMT
+    **Name**: Checklist Business Hour
+    **Timezone**: GMT
     Un-check Saturday and Sunday as working days
 4. Go to **Setup **--> **Object Manager**
     Go to **Fields and Relationships** on the Checklist Task Object
